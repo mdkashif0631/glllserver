@@ -1,0 +1,140 @@
+import { Schema, model } from 'mongoose';
+
+
+
+
+const propertySchema = new Schema({
+  Project_type: { type: String, required: true},
+  Project_category: { type: String, required: true},
+  Project_status: { type: String, required: true},
+  Project_tag: { type: [String], required: true},
+  Id: String,
+  Project_File_Name: { type: String, required: true },
+  Project_Name: { type: String, required: true },
+  Developer_Name: { type: String, required: true },
+  Developer_Logo: String,
+  Description: String,
+  Developer_Rera_No: { type: String, required: true },
+
+  // Address
+  State: { type: String, required: true },
+  City: { type: String, required: true },
+  Location: { type: String, required: true },
+  Localities: { type: String },
+  Pin_Code: { type: String },
+
+  // Features for various BHK types
+  Beds_bhk: String,
+  Additional_Room: String,
+  Super_Area_bhk: String,
+  Carpet_Area_bhk: String,
+  Built_Up_Area_bhk: String,
+  Price_per_sq_bhk: String,
+  Total_Price_bhk: String,
+  Floor_Plan_bhk: String,
+
+  Beds_bhk1: String,
+  Additional_Room1: String,
+  Super_Area_bhk1: String,
+  Carpet_Area_bhk1: String,
+  Built_Up_Area_bhk1: String,
+  Price_per_sq_bhk1: String,
+  Total_Price_bhk1: String,
+  Floor_Plan_bhk1: String,
+
+  Beds_bhk2: String,
+  Additional_Room2: String,
+  Super_Area_bhk2: String,
+  Carpet_Area_bhk2: String,
+  Built_Up_Area_bhk2: String,
+  Price_per_sq_bhk2: String,
+  Total_Price_bhk2: String,
+  Floor_Plan_bhk2: String,
+
+  Beds_bhk3: String,
+  Additional_Room3: String,
+  Super_Area_bhk3: String,
+  Carpet_Area_bhk3: String,
+  Built_Up_Area_bhk3: String,
+  Price_per_sq_bhk3: String,
+  Total_Price_bhk3: String,
+  Floor_Plan_bhk3: String,
+
+  Beds_bhk4: String,
+  Additional_Room4: String,
+  Super_Area_bhk4: String,
+  Carpet_Area_bhk4: String,
+  Built_Up_Area_bhk4: String,
+  Price_per_sq_bhk4: String,
+  Total_Price_bhk4: String,
+  Floor_Plan_bhk4: String,
+
+  Beds_bhk5: String,
+  Additional_Room5: String,
+  Super_Area_bhk5: String,
+  Carpet_Area_bhk5: String,
+  Built_Up_Area_bhk5: String,
+  Price_per_sq_bhk5: String,
+  Total_Price_bhk5: String,
+  Floor_Plan_bhk5: String,
+
+  Beds_bhk6: String,
+  Additional_Room6: String,
+  Super_Area_bhk6: String,
+  Carpet_Area_bhk6: String,
+  Built_Up_Area_bhk6: String,
+  Price_per_sq_bhk6: String,
+  Total_Price_bhk6: String,
+  Floor_Plan_bhk6: String,
+
+  Beds_bhk7: String,
+  Additional_Room7: String,
+  Super_Area_bhk7: String,
+  Carpet_Area_bhk7: String,
+  Built_Up_Area_bhk7: String,
+  Price_per_sq_bhk7: String,
+  Total_Price_bhk7: String,
+  Floor_Plan_bhk7: String,
+
+  Beds_bhk8: String,
+  Additional_Room8: String,
+  Super_Area_bhk8: String,
+  Carpet_Area_bhk8: String,
+  Built_Up_Area_bhk8: String,
+  Price_per_sq_bhk8: String,
+  Total_Price_bhk8: String,
+  Floor_Plan_bhk8: String,
+
+  Penthouse: String,
+  Super_Area_Penthouse: String,
+  Carpet_Area_Penthouse: String,
+  Built_Up_Area_Penthouse: String,
+  Price_per_sq_Penthouse: String,
+  Total_Price_Penthouse: String,
+  Floor_Plan_Penthouse: String,
+  Master_Plan: String,
+  Location_Map: String,
+  Google_Map: String,
+  End_price: String,
+  Start_price: String,
+
+  Image: String,
+  Image01: String,
+  Image02: String,
+  Image03: String,
+  Image04: String,
+  Main_Image: { type: String, required: true},
+
+  Built: String,
+  Garages: String,
+  Mode: String,
+  Possession: String,
+  Number_of_unit: String,
+
+  Security: String,
+  Link: String,
+  Amenities: []
+});
+
+const Property = model('Property', propertySchema);
+export default Property;
